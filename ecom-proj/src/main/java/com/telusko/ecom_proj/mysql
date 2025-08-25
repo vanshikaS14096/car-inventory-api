@@ -1,0 +1,8 @@
+INSERT INTO product
+(available, price, id, quantity, date, brand, category, desc, name)
+VALUES
+(true, 750000.00, 101, 50, '2024-01-15', 'Tata Motors', 'Cars', 'A compact SUV with excellent safety features and performance.', 'Tata Nexon'),
+(true, 550000.00, 102, 100, '2024-02-01', 'Maruti Suzuki', 'Cars', 'A popular hatchback known for its fuel efficiency and reliability.', 'Maruti Suzuki Swift'),
+(true, 950000.00, 103, 75, '2024-03-01', 'Hyundai', 'Cars', 'A stylish SUV with advanced features and comfortable interior.', 'Hyundai Creta'),
+(true, 1200000.00, 104, 30, '2024-04-01', 'Mahindra', 'Cars', 'A rugged off-road SUV with a powerful engine and modern amenities.', 'Mahindra Thar'),
+(true, 1450000.00, 105, 20, '2024-05-01', 'Toyota', 'Cars', 'A preium sedan with hybrid technology and elegant styling.', 'Toyota Camry');
